@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This plugin has moved to [supernote-plugins](https://github.com/vincentaravantinos/supernote-plugins/tree/main/scribble).**
+> Development continues there, and new versions will be published on
+> [its releases page](https://github.com/vincentaravantinos/supernote-plugins/releases), tagged `scribble-vX.Y.Z`.
+> Versions released up to December 2026 stay available here.
+
 # Scribble
 
 Erase Supernote handwriting the way you do on paper: scrub back and forth over
